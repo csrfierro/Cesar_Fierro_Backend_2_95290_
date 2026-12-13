@@ -1,6 +1,6 @@
 # DeportesEventos API
 
-Base arquitectónica de una **API REST** para una plataforma de **eventos e inscripciones deportivas**, desarrollada como parte del primer módulo del curso **Programación Backend II** (Coder House).
+Base arquitectónica de una **API REST** para una plataforma de **eventos e inscripciones deportivas**, desarrollada como parte del curso **Programación Backend II: Diseño y Arquitectura Backend** — Comisión **95290** (Coder House).
 
 El objetivo de esta entrega es dejar armado un **punto de partida sólido**: un servidor Express organizado por capas, listo para escalar en las próximas entregas (autenticación con JWT, roles, gestión de eventos, inscripciones, control de cupos y notificaciones).
 
