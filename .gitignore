@@ -1,0 +1,18 @@
+# Variables de entorno (nunca se suben al repositorio)
+.env
+.env.local
+.env.*.local
+
+# Dependencias del proyecto
+node_modules/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Sistema operativo / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
