@@ -97,11 +97,11 @@ deporteseventos-api/
     │
     ├── routes/
     │   ├── Event.router.js   # GET /api/events
-    │   └── Sessions.router.js# GET /api/sessions (sin auth)
+    │   └── Users.router.js    # GET /api/users (lista), POST /api/users (crear)
     │
     ├── controllers/
     │   ├── Event.controller.js   # getEvents
-    │   └── Sessions.controller.js# getSessions (initial)
+    │   └── UsersController.js    # getUsers, createUser
     │
     ├── services/
     │   └── Event.service.js      # Lógica de negocio
@@ -133,7 +133,8 @@ deporteseventos-api/
 | ------ | ----------------- | ----------------------------------------------------- |
 | `GET`  | `/api/health`     | `200 { "status": "ok", "message": "Servicio activo" }`|
 | `GET`  | `/api/events`     | `200 { "status": "success", "payload": [] }` (lista vacía, sin lógica todavía) |
-| `GET`  | `/api/sessions`   | `200` (estructura inicial, sin lógica de auth)        |
+| `GET`  | `/api/users`    | `200 { "status": "success", "payload": [...] }` (lista de usuarios) |
+| `POST` | `/api/users`    | `201 { "status": "success", "payload": { ...usuario } }` (crear usuario) |
 
 ---
 

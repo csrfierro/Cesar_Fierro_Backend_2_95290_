@@ -3,7 +3,7 @@
 // OJO: acá NO se levanta el servidor, solo se prepara todo.
 import express from 'express';
 import EventRouter from './routes/Event.router.js';
-import SessionsRouter from './routes/Sessions.router.js';
+import UsersRouter from './routes/Users.router.js';
 import notFound from './middlewares/notFound.js';
 import errorHandler from './middlewares/errorHandler.js';
 import logger from './config/logger.js';
@@ -26,7 +26,7 @@ app.get('/api/health', (req, res) => {
 
 // Rutas del proyecto (organizadas por capas)
 app.use('/api/events', EventRouter);
-app.use('/api/sessions', SessionsRouter);
+app.use('/api/users', UsersRouter);
 
 // Si la ruta no existe -> 404
 app.use(notFound);
