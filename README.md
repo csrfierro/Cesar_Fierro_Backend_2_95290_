@@ -131,7 +131,7 @@ deporteseventos-api/
 
 | Método | Ruta              | Respuesta                                             |
 | ------ | ----------------- | ----------------------------------------------------- |
-| `GET`  | `/api/health`     | `200 { "status": "ok", "message": "Servicio activo" }`|
+| `GET`  | `/api/health`     | `200 { "status": "ok", "message": "Servidor activo" }`|
 | `GET`  | `/api/events`     | `200 { "status": "success", "payload": [] }` (lista vacía, sin lógica todavía) |
 | `GET`  | `/api/users`    | `200 { "status": "success", "payload": [...] }` (lista de usuarios) |
 | `POST` | `/api/users`    | `201 { "status": "success", "payload": { ...usuario } }` (crear usuario) |
